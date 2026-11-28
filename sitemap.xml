@@ -63,7 +63,13 @@
 
   <url>
     <loc>https://aevloop.com/delete-data</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://aevloop.com/delete-data/taskroll</loc>
+    <lastmod>2026-11-25</lastmod>
     <priority>0.70</priority>
   </url>
 
