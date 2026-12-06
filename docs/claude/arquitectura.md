@@ -1,0 +1,15 @@
+# Arquitectura
+
+Sitio web estático de **Aevloop** (dominio `aevloop.com`), migrado desde Hostalia a GitHub. No hay build, gestor de paquetes, linter ni tests: son HTML/CSS/JS escritos a mano. Para verlo basta abrir `index.html` o servir la carpeta (p. ej. `python -m http.server`).
+
+- Cuatro páginas (`/`, `/privacy`, `/terms`, `/delete-data`), cada una un `index.html` con su propio `<head>` y cabecera/pie repetidos a mano. El estilo y la lógica son compartidos: `assets/site.css` (variables de color, componentes) y `assets/site.js` (iconos, índice lateral de las páginas legales, fondo de partículas en `<canvas>` y animaciones al hacer scroll).
+- Las fuentes (Geist y Geist Mono) están alojadas en `assets/fonts/` y los iconos son SVG propios en `assets/site.js`; no hay CDN ni nada instalado. Los badges de las tiendas están en `assets/badges/` (no los modifiques: Apple y Google lo prohíben). La web no hace peticiones a terceros.
+- La web es **solo de tema oscuro** (ya no hay selector de tema ni `data-theme`); los colores son variables CSS en `:root` de `assets/site.css` (`--iris`, `--saffron`, etc.).
+- Fondo de partículas (`initParticles` en `assets/site.js`): en la portada un enjambre de triángulos forma un móvil que, al bajar, cambia de figura según la sección (`DEFS`: apps, método, stack, FAQ, caja de contacto). Funciona también en móvil y tablet. Con `prefers-reduced-motion` se desactivan las animaciones ligadas al scroll. Si se añade una sección con figura propia, hay que registrarla en `DEFS`.
+- Animaciones de scroll (`initScrollFx`): barra de progreso de lectura, palabras que aparecen una a una (`splitWords`) y elementos `.reveal`.
+- La sección `#contacto` de la home es un formulario de sugerencias y problemas (`#feedbackForm`) que no usa servidor: abre el correo del usuario con el mensaje preparado (`mailto:`). El correo de contacto es `aevloop.dev@gmail.com` (aparece en `index.html`, en el JSON-LD y en las páginas legales).
+- Las apps de la home están en el objeto `APPS` del script al final de `index.html` (más un botón `.app-card` con su `data-app` por app); sus iconos van en `assets/apps/`.
+- El logo es `assets/logo/icono.svg` (y `icono.png`, `icono-192.png`, `apple-touch-icon.png`, `og.png`, `favicon.ico` derivados de él; `site.webmanifest` usa los de 192 y 512).
+- Los enlaces internos son absolutos (`/privacy`, `/terms`, `/delete-data`) y asumen que el sitio se sirve desde la raíz del dominio, con las URLs sin `.html`. Abrir los archivos con `file://` rompe esos enlaces.
+- Cada app tiene su política y sus términos en `/privacy/<app>` y `/terms/<app>` (Pueblo Duerme, TaskRoll, Swipe Pic), enlazados desde las páginas generales y desde `/delete-data`. TaskRoll usa cuenta y Firebase (sin anuncios), a diferencia de Pueblo Duerme; por tener cuenta, además tiene página propia de borrado en `/delete-data/taskroll` (la URL para Google Play).
+- `sitemap.xml` y `robots.txt` apuntan a `https://aevloop.com`; si se añade o quita una página hay que actualizar el sitemap.
