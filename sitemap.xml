@@ -73,4 +73,22 @@
     <priority>0.70</priority>
   </url>
 
+  <url>
+    <loc>https://aevloop.com/privacy/head-fighter</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://aevloop.com/terms/head-fighter</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://aevloop.com/delete-data/head-fighter</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.70</priority>
+  </url>
+
 </urlset>
