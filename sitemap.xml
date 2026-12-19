@@ -91,4 +91,22 @@
     <priority>0.70</priority>
   </url>
 
+  <url>
+    <loc>https://aevloop.com/privacy/opoday</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://aevloop.com/terms/opoday</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://aevloop.com/delete-data/opoday</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.70</priority>
+  </url>
+
 </urlset>
