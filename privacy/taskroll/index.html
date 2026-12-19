@@ -34,28 +34,30 @@
     <main id="main">
         <div class="content">
             <h1>Política de Privacidad de TaskRoll</h1>
-            <p class="date">Última actualización: 8 de diciembre de 2026</p>
+            <p class="date">Última actualización: 19 de diciembre de 2026</p>
 
-            <p>Esta política describe cómo <strong>TaskRoll</strong> (en adelante, «la app»), desarrollada por <strong>Aevloop</strong>, trata tu información en Android y en iOS. Complementa la <a href="/privacy">política de privacidad general de Aevloop</a>, pero puede leerse por separado. A diferencia de otras apps de Aevloop, TaskRoll sí guarda tus datos en la nube para que no los pierdas y puedas recuperarlos en otro móvil.</p>
+            <p>Esta política describe cómo <strong>TaskRoll</strong> (en adelante, «la app»), desarrollada por <strong>Aevloop</strong>, trata tu información en Android y en iOS. Complementa la <a href="/privacy">política de privacidad general de Aevloop</a>, pero puede leerse por separado. Si usas la app como invitado, tu contenido se guarda solo en tu móvil. Si creas una cuenta, TaskRoll lo guarda en la nube para que no lo pierdas y puedas recuperarlo en otro móvil.</p>
 
             <h2>1. Datos que guarda la app</h2>
-            <p>La app guarda en tu cuenta, dentro de una base de datos de <strong>Google Firebase (Cloud Firestore)</strong> alojada en la Unión Europea (Bélgica, <code>europe-west1</code>):</p>
+            <p>Si tienes una cuenta, la app guarda en ella, dentro de una base de datos de <strong>Google Firebase (Cloud Firestore)</strong> alojada en la Unión Europea (Bélgica, <code>europe-west1</code>):</p>
             <ul>
                 <li><strong>Tu contenido:</strong> tareas (título, nota, categoría, fecha, hora, estado), notas de texto, lista de la compra, categorías, rutinas y cumpleaños (nombre de la persona y fecha) que tú escribes.</li>
                 <li><strong>Datos de la cuenta:</strong> un identificador de usuario y, según cómo entres, tu correo electrónico y el nombre que te asigne Google o Apple. Si usas correo y contraseña, la contraseña la gestiona Firebase Authentication y Aevloop no puede verla.</li>
             </ul>
-            <p>Puedes usar la app como <strong>invitado</strong>, sin dar ningún dato personal: se crea una cuenta anónima con un identificador aleatorio. Si más tarde inicias sesión, tus datos de invitado se vinculan a esa cuenta.</p>
+            <p>Puedes usar la app como <strong>invitado</strong>, sin dar ningún dato personal y sin crear ninguna cuenta: tu contenido se guarda <strong>solo en tu móvil</strong> y no lo enviamos a nuestros servidores. Las copias de seguridad de tu sistema (Google en Android, iCloud en iOS), si las tienes activadas, pueden incluirlo.</p>
+            <p>Si más tarde creas una cuenta, ese contenido se sube a ella. Si entras en una cuenta que ya existía, la app te pregunta si quieres añadirlo a la cuenta o borrarlo del móvil.</p>
+            <p>Hasta la versión 0.1.1, el modo invitado sí creaba una cuenta anónima en Firebase. Al abrir una versión posterior con conexión, la app traslada esos datos a tu móvil y borra del servidor los datos y la cuenta anónima. Si no actualizas la app, o la desinstalaste antes de hacerlo, pueden seguir en el servidor, sin correo ni nombre asociados.</p>
             <p>Escribe en tus tareas, notas y cumpleaños solo lo que quieras guardar. Los nombres de terceros que añadas a los cumpleaños los introduces tú, bajo tu responsabilidad.</p>
 
             <h2>2. Datos que se guardan solo en tu dispositivo</h2>
-            <p>Estos datos no salen de tu móvil: el tema, el idioma, el nombre con el que quieres que te llame la app, los ajustes de recordatorios, los avisos descartados, las frases recientes de la mascota, el récord de la mascota competitiva y la correspondencia entre tus tareas y los eventos de tu calendario del móvil. Desaparecen al borrar la app o sus datos.</p>
+            <p>Estos datos no salen de tu móvil: el tema, el idioma, el nombre con el que quieres que te llame la app, los ajustes de recordatorios, los avisos descartados, las frases recientes de la mascota, el récord de la mascota competitiva y la correspondencia entre tus tareas y los eventos de tu calendario del móvil. Si eres invitado, aquí se guarda además todo tu contenido (apartado 1). Desaparecen al borrar la app o sus datos, aunque las copias de seguridad de tu sistema pueden conservarlos y restaurarlos.</p>
 
             <h2>3. Permisos</h2>
             <ul>
                 <li><strong>Notificaciones:</strong> para los recordatorios locales (resumen diario, tareas con hora, cumpleaños). Se programan en el propio móvil, sin servidor.</li>
                 <li><strong>Micrófono y reconocimiento de voz:</strong> solo cuando pulsas el botón de dictado. La app usa el reconocimiento de voz de tu sistema (Google en Android, Apple en iOS), que puede procesar el audio en sus servidores según sus propias condiciones. La app no guarda el audio, solo el texto resultante si lo guardas como nota.</li>
                 <li><strong>Calendario:</strong> opcional y desactivado por defecto. Si lo activas en Ajustes, la app crea y actualiza eventos en el calendario del móvil que elijas. No lee ni envía el resto de tu calendario.</li>
-                <li><strong>Internet:</strong> para sincronizar con tu cuenta.</li>
+                <li><strong>Internet:</strong> para iniciar sesión, sincronizar con tu cuenta y proteger el servicio. Como invitado puedes usar la app sin conexión.</li>
             </ul>
             <p>La app no solicita acceso a la ubicación, los contactos, las fotos ni los archivos.</p>
 
@@ -72,7 +74,9 @@
             <p>Tratamos tus datos únicamente para prestarte el servicio que has pedido: guardar y sincronizar tus tareas, enviarte los recordatorios que configuras y proteger tu cuenta. Las estadísticas de uso nos sirven solo para mejorar la app y se basan en tu consentimiento: están desactivadas hasta que las aceptas y puedes retirarlo cuando quieras en <strong>Ajustes &gt; Más &gt; Estadísticas de uso</strong>. No los usamos para perfilarte ni para otros fines.</p>
 
             <h2>6. Conservación y eliminación</h2>
-            <p>Conservamos tus datos mientras tengas la cuenta. Puedes borrarlos tú mismo en cualquier momento desde <strong>Ajustes &gt; Cuenta &gt; Borrar cuenta y datos</strong>: se eliminan para siempre tu cuenta y todo tu contenido, y no se puede deshacer. Las cuentas de invitado que no se vinculan quedan inactivas, y desinstalar la app no borra sus datos de la nube: si quieres eliminarlos, borra la cuenta desde la app antes de desinstalarla. Consulta cómo pedirlo en la página de <a href="/delete-data/taskroll">eliminación de datos</a>. Las copias de seguridad técnicas de Google pueden tardar un tiempo limitado en desaparecer.</p>
+            <p>Si tienes una cuenta, conservamos tus datos mientras la tengas. Puedes borrarlos tú mismo en cualquier momento desde <strong>Ajustes &gt; Cuenta &gt; Borrar cuenta y datos</strong>: se eliminan para siempre tu cuenta y todo tu contenido, y no se puede deshacer. Desinstalar la app no borra los datos de tu cuenta.</p>
+            <p>Si eres invitado, tus datos están solo en tu móvil: bórralos desde <strong>Ajustes &gt; Cuenta &gt; Borrar datos de este móvil</strong> o desinstalando la app. Las copias de seguridad de tu sistema se gestionan desde los ajustes del móvil.</p>
+            <p>Consulta cómo pedirlo en la página de <a href="/delete-data/taskroll">eliminación de datos</a>. Las copias de seguridad técnicas de Google pueden tardar un tiempo limitado en desaparecer.</p>
 
             <h2>7. Seguridad</h2>
             <p>Cada usuario solo puede leer y escribir sus propios datos, que se transmiten cifrados. Aun así, ningún sistema es infalible: usa una contraseña única y no guardes en la app información especialmente sensible.</p>
