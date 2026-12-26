@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacidad de Surti | Aevloop</title>
-    <meta name="description" content="Política de privacidad de Surti: ubicación, datos en tu dispositivo, servicios externos, conservación y tus derechos.">
+    <meta name="description" content="Política de privacidad de Surti: ubicación, datos en tu dispositivo, estadísticas de uso, informes de errores, servicios externos, conservación y tus derechos.">
     <link rel="canonical" href="https://aevloop.com/privacy/surti/">
     <meta name="theme-color" content="#000000">
     <meta name="color-scheme" content="dark">
@@ -34,24 +34,24 @@
     <main id="main">
         <div class="content">
             <h1>Política de Privacidad de Surti</h1>
-            <p class="date">Última actualización: 25 de diciembre de 2026</p>
+            <p class="date">Última actualización: 26 de diciembre de 2026</p>
 
             <p>Esta política describe cómo <strong>Surti</strong> (en adelante, «la app»), desarrollada por <strong>Aevloop</strong>, trata tu información en Android y en iOS. Surti muestra los precios de las gasolineras de España y estima si compensa desviarse a una más barata. Complementa la <a href="/privacy">política de privacidad general de Aevloop</a>, pero puede leerse por separado.</p>
 
             <h2>1. Resumen</h2>
-            <p>La app no tiene cuentas, anuncios, estadísticas de uso ni herramientas de seguimiento, y no te pide nombre, correo ni teléfono. Para mostrar precios, mapas y rutas sí se conecta a los servicios que se indican en el apartado 4.</p>
+            <p>La app no tiene cuentas ni anuncios, no te pide nombre, correo ni teléfono y no te rastrea en otras apps o webs. Las <a href="#estadisticas">estadísticas de uso</a> solo se envían si las aceptas. Los <a href="#errores">informes de errores</a> están activados de serie y puedes desactivarlos. Ninguno de esos datos se vincula a tu identidad. Para mostrar precios, mapas y rutas la app se conecta a los servicios que se indican en el apartado 4.</p>
 
             <h2>2. Datos que se guardan en tu dispositivo</h2>
             <ul>
                 <li>Gasolineras favoritas, gasolinera habitual, vehículos, descuentos, repostajes, filtros y ajustes.</li>
                 <li>La última ubicación conocida y los precios descargados, para abrir más rápido y para los avisos y los widgets.</li>
             </ul>
-            <p>Aevloop no recibe estos datos. En Android, la app queda excluida de la copia de seguridad en la nube y de la transferencia entre dispositivos. En iOS pueden incluirse en la copia de seguridad de iCloud, en tu propia cuenta, si la tienes activada.</p>
+            <p>Aevloop no recibe estos datos (los apartados 5 y 6 explican qué recogen las estadísticas y los informes de errores). En Android, la app queda excluida de la copia de seguridad en la nube y de la transferencia entre dispositivos. En iOS pueden incluirse en la copia de seguridad de iCloud, en tu propia cuenta, si la tienes activada.</p>
 
             <h2>3. Ubicación y permisos</h2>
             <ul>
                 <li><strong>Ubicación:</strong> se usa mientras tienes la app abierta para mostrarte las gasolineras cercanas y calcular distancias. No se lee con la app cerrada. Puedes denegar o retirar el permiso en los ajustes del dispositivo y elegir el lugar a mano.</li>
-                <li><strong>Internet:</strong> para descargar precios, mapas y distancias.</li>
+                <li><strong>Internet:</strong> para descargar precios, mapas y distancias, y para enviar las estadísticas de uso y los informes de errores.</li>
                 <li><strong>Notificaciones:</strong> solo si activas los avisos de bajada de precio. Se crean en el propio móvil, sin servidores de notificaciones.</li>
                 <li><strong>Actividad en segundo plano:</strong> si usas avisos o widgets, la app descarga precios de vez en cuando con la app cerrada, usando la última ubicación guardada.</li>
             </ul>
@@ -64,26 +64,39 @@
                 <li><strong>Mapa (<a href="https://openfreemap.org/privacy/" rel="noopener" target="_blank">OpenFreeMap</a>):</strong> al abrir un mapa se le piden las imágenes de la zona que estás mirando.</li>
                 <li><strong>Distancias por carretera (servidor de Aevloop, alojado en <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Cloudflare</a>):</strong> la app envía el cuadro de unos 300 m en el que estás, nunca el punto exacto. El servidor calcula las distancias con <a href="https://openrouteservice.org/privacy-policy/" rel="noopener" target="_blank">openrouteservice</a> u otro proveedor de rutas equivalente.</li>
                 <li><strong>Gasolineras en ruta:</strong> si aceptas el aviso que aparece la primera vez, se envían a nuestro servidor, y de ahí a openrouteservice, el origen y el destino redondeados a cuadros de unos 300 m, las gasolineras que se comparan y puntos del recorrido cercanos a ellas. También puedes buscar en línea recta sin enviar nada.</li>
+                <li><strong>Estadísticas de uso e informes de errores (Google Firebase):</strong> según se explica en los apartados 5 y 6.</li>
                 <li><strong>Cómo llegar:</strong> abre la app de mapas que elijas (Google Maps, Apple Maps o Waze) con el destino y, en un viaje, el origen y la parada. A partir de ahí se aplica la política de esa app.</li>
             </ul>
             <p>Aevloop no vende tus datos ni los usa para publicidad.</p>
 
-            <h2>5. Qué conserva nuestro servidor</h2>
+            <h2 id="estadisticas">5. Estadísticas de uso (opcionales)</h2>
+            <p>La app incluye <strong>Firebase Analytics</strong> (Google Analytics para Firebase) para saber cuánta gente la usa y cómo. <strong>Está desactivado de fábrica</strong> y solo se activa si lo aceptas, en el aviso que aparece a partir del tercer día de uso (con la casilla sin marcar) o con el interruptor de Ajustes &gt; Estadísticas de uso. Si lo aceptas, Google recibe:</p>
+            <ul>
+                <li>Datos que Firebase registra automáticamente, como la primera apertura, las sesiones, las pantallas, el tiempo de uso y las actualizaciones de la app.</li>
+                <li>Un identificador de la instalación, datos del dispositivo (modelo, sistema, idioma, versión de la app) y la zona aproximada (país o ciudad) que Google deduce de tu dirección IP.</li>
+            </ul>
+            <p>No se usa el identificador de publicidad ni se usan estos datos para anuncios. Puedes retirar el permiso cuando quieras con el mismo interruptor: la recogida se detiene y se restablece el identificador de estadísticas. Los datos de usuarios y eventos se conservan como máximo 14 meses; los informes agregados, que no identifican a nadie, pueden conservarse más tiempo.</p>
+
+            <h2 id="errores">6. Informes de errores</h2>
+            <p>La app incluye <strong>Firebase Crashlytics</strong>, de Google, para poder arreglar los fallos. <strong>Está activado de serie</strong>. Si la app falla, envía el informe del error (dónde se ha producido y su mensaje), el modelo y el estado del móvil, la versión del sistema y de la app y un identificador de la instalación. Si tienes activadas las estadísticas de uso, el informe puede incluir los últimos eventos registrados antes del fallo. Puedes desactivarlo en Ajustes &gt; Informes de errores; los informes que estén sin enviar se borran. Google conserva los informes 90 días.</p>
+            <p>En ambos casos Google trata los datos por cuenta de Aevloop y puede hacerlo fuera de tu país, incluido Estados Unidos, con las garantías descritas en la <a href="https://firebase.google.com/support/privacy" rel="noopener" target="_blank">información de privacidad de Firebase</a>.</p>
+
+            <h2>7. Qué conserva nuestro servidor</h2>
             <p>Las distancias calculadas para un cuadro se guardan hasta 180 días, sin asociarlas a ninguna persona, para no repetir el cálculo. Las rutas de los viajes no se guardan. Para evitar abusos se guarda un código derivado de tu dirección IP (no la IP), que se descarta al cambiar de día. Cloudflare trata los datos de conexión según su propia política, y puede hacerlo fuera de tu país.</p>
 
-            <h2>6. Base legal</h2>
-            <p>Tratamos estos datos para prestarte las funciones que pides (ejecución del servicio) y, en el caso del control de abusos, por nuestro interés legítimo en mantenerlo disponible. El acceso a la ubicación depende de tu permiso, que puedes retirar cuando quieras.</p>
+            <h2>8. Base legal</h2>
+            <p>Tratamos estos datos para prestarte las funciones que pides (ejecución del servicio). El control de abusos y los informes de errores se basan en nuestro interés legítimo en mantener la app disponible y sin fallos; puedes oponerte a los informes desactivándolos. Las estadísticas de uso se basan en tu consentimiento. El acceso a la ubicación depende de tu permiso, que puedes retirar cuando quieras.</p>
 
-            <h2>7. Conservación y eliminación</h2>
-            <p>Los datos de tu dispositivo permanecen hasta que borres la app o sus datos. Los mensajes que nos envías por correo se guardan el tiempo necesario para atenderlos. Consulta la página de <a href="/delete-data/surti">eliminación de datos</a>.</p>
+            <h2>9. Conservación y eliminación</h2>
+            <p>Los datos de tu dispositivo permanecen hasta que borres la app o sus datos. Las estadísticas de uso y los informes de errores se conservan los plazos de los apartados <a href="#estadisticas">5</a> y <a href="#errores">6</a>. Los mensajes que nos envías por correo se guardan el tiempo necesario para atenderlos. Consulta la página de <a href="/delete-data/surti">eliminación de datos</a>.</p>
 
-            <h2>8. Menores</h2>
+            <h2>10. Menores</h2>
             <p>La app no está dirigida a menores de 13 años y Aevloop no recopila conscientemente información personal de ellos.</p>
 
-            <h2>9. Tus derechos</h2>
-            <p>Puedes solicitar acceso, rectificación o eliminación de tus datos, limitar u oponerte al tratamiento y pedir su portabilidad escribiendo a <strong style="word-break: break-all;">aevloop.dev@gmail.com</strong>. También puedes reclamar ante la autoridad de protección de datos de tu país (en España, la AEPD). Como la app no tiene cuentas, normalmente no podremos identificar qué datos de conexión son tuyos.</p>
+            <h2>11. Tus derechos</h2>
+            <p>Puedes solicitar acceso, rectificación o eliminación de tus datos, limitar u oponerte al tratamiento y pedir su portabilidad escribiendo a <strong style="word-break: break-all;">aevloop.dev@gmail.com</strong>. También puedes reclamar ante la autoridad de protección de datos de tu país (en España, la AEPD). Como la app no tiene cuentas, normalmente no podremos identificar qué datos de conexión, estadísticas o informes de errores son tuyos.</p>
 
-            <h2>10. Cambios en esta política</h2>
+            <h2>12. Cambios en esta política</h2>
             <p>Podemos actualizar esta política. Publicaremos la nueva versión en esta página con su fecha de actualización.</p>
 
             <p style="margin-top: 50px;">Si tienes alguna pregunta, contáctanos en: <br>
